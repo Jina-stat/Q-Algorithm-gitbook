@@ -1,0 +1,26 @@
+{
+  "title": "양자 알고리즘 가이드",
+  "description": "양자 컴퓨팅과 양자 알고리즘에 대한 종합적인 가이드",
+  "author": "Q-Algorithm Team",
+  "language": "ko",
+  "structure": {
+    "readme": "README.md",
+    "summary": "SUMMARY.md"
+  },
+  "plugins": [
+    "highlight",
+    "search",
+    "github",
+    "copy-code-button",
+    "expandable-chapters",
+    "back-to-top-button"
+  ],
+  "pluginsConfig": {
+    "github": {
+      "url": "https://github.com/your-username/Q-Algorithm-gitbook"
+    },
+    "copy-code-button": {
+      "title": "코드 복사"
+    }
+  }
+} 
